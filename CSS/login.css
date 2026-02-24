@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: rgb(1, 114, 1);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding-top: 150px;
+}
+form{
+    background-color: #f8f5f0;
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 2px 2px;
+    margin-left: 500px;
+}
+form h2{
+    text-align: center;
+}
+.input_box{
+    width: 100%;
+    position: relative;
+    margin-bottom: 25px;
+}
+.input_box input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: solid rgba(255, 255, 255, 0,2);
+    color: black;
+    padding-right: 40px;
+}
+.input_box input::placeholder{
+    color: #c5c2c2;
+}
+.connect{
+    width: 100%;
+    
+}
+.connect button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: #0ab1f3;
+    border: 1px solid;
+}
+.inscript{
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 10px;
+    line-height: 30px;
+}

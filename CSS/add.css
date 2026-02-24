@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.log{
+    display: flex;
+    align-items: center;
+}
+.links {
+    display: flex;
+    padding: 10px;
+    gap: 30px;
+    align-items: center;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 15px 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    color: white;
+}
+.btn{
+    margin-left: auto;
+}
+.btn1 {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn1:hover {
+    background-color: #ee5a52;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(255, 107, 107, 0.3);
+} 
+.l1, .l2{
+    font-size: 20px;
+} 
+.headCat {
+    border-radius: 12px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 40px;
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.15);
+    background: linear-gradient(135deg, #f8f9fa 0%, #e8eef7 100%);
+    display: flex;
+    align-items: center;
+    align-content: center;
+    border-left: 5px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.headCat:hover {
+    transform: translateX(5px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.25);
+}
+footer{
+    background-color: #eae9e9;
+    padding: 30px;
+}
+.f2{
+    margin-left: 30px;
+    font-size: 20px;
+}
+.footer1{
+    background-color: #fdf2f2d8;
+    padding: 20px;
+    gap: 30px;
+}
+.f3{
+    margin-left: 30px;
+    font-size: 18px;
+    gap: 30px;
+    text-align: center;
+}
+.ssf3{
+    align-content: space-between;
+    text-align: center;
+    padding: 30px;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+.chip {
+
+display: inline-block;
+
+padding: 0 25px;
+
+height: 50px;
+
+font-size: 16px;
+
+line-height: 50px;
+
+border-radius: 25px;
+
+background-color: #f1f1f1;
+
+}
+
+
+
+.chip img {
+
+ float: left;
+
+ margin: 0 10px 0 -25px;
+
+ height: 50px;
+
+ width: 50px;
+
+ border-radius: 50%;
+
+}
+form{
+    margin-left: 400px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f8f5f0;
+    padding: 30px;
+    width: 450px;
+}
+.input_box{
+    width: 100%;
+    position: relative;
+    margin-bottom: 25px;
+}
+.input_box input{
+    width: 90%;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: solid rgba(255, 255, 255, 0,2);
+    color: black;
+    padding-right: 40px;
+}
+.input_box input::placeholder{
+    color: #c5c2c2;
+}
+.input_box textarea{
+    width: 90%;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: solid rgba(255, 255, 255, 0,2);
+    color: black;
+    padding-right: 40px;
+}
+button{
+     width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: #0ab1f3;
+    border: 1px solid;
+}

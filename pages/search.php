@@ -23,13 +23,23 @@
         
 </header>
 <body>
-    
-    <form action="./../traitement/traitemen_search.php" method="get">
-        <div class="barre_search">
-            <input type="text" name="search" id="search" placeholder="Rechercher un livre..." class="search">
-            <button class="recherche">Rechercher</button>
-        </div>
-    </form>
+
+    <div class="search-page">
+
+  <h2 class="search-title">Rechercher un <em>ouvrage</em></h2>
+  <div class="search-rule"><span>✦</span></div>
+
+  <form action="./../traitement/traitemen_search.php" method="get">
+    <div class="barre_search">
+      <input type="text" name="search" id="search" placeholder="Titre, auteur, genre…" class="search">
+      <button class="recherche"><span>Rechercher</span></button>
+    </div>
+  </form>
+
+  <p class="search-hint">Parcourez notre collection de livres disponibles</p>
+
+</div>
+
 </body>
 
 

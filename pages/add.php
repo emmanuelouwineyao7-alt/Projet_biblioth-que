@@ -19,7 +19,7 @@
         </div>
 </header>
 <body>
-    <form action="./../traitement/traitement-add.php" accept-charset="utf-8" method="post">
+    <!-- <form action="./../traitement/traitement-add.php" accept-charset="utf-8" method="post">
         <div class="input_box">
           <label for="titre">Titre</label><br>
           <input type="text" name="titre" placeholder="titre du livre">
@@ -49,7 +49,60 @@
             <input type="nombre" name="nombre_exemplair" placeholder="exemplaire">
         </div>
         <button>Ajouter</button>
-    </form>
+    </form> -->
+
+    <div class="add-page">
+
+  <div class="add-heading">
+    <h2>Ajouter un <em>livre</em></h2>
+    <div class="add-rule"><span>❧</span></div>
+  </div>
+
+  <form action="./../traitement/traitement-add.php" accept-charset="utf-8" method="post">
+
+    <div class="input_box">
+      <label for="titre">Titre</label>
+      <input type="text" name="titre" id="titre" placeholder="Titre du livre…">
+    </div>
+
+    <div class="input_box">
+      <label for="auteur">Auteur</label>
+      <input type="text" name="auteur" id="auteur" placeholder="Nom de l'auteur…">
+    </div>
+
+    <div class="input_box">
+      <label for="genre">Genre</label>
+      <input type="text" name="genre" id="genre" placeholder="Roman, Essai, Poésie…">
+    </div>
+
+    <div class="input_box">
+      <label for="description">Description</label>
+      <textarea name="description" id="description" placeholder="Résumé ou présentation du livre…"></textarea>
+    </div>
+
+    <div class="input_row">
+      <div class="input_box">
+        <label for="langue">Langue</label>
+        <input type="text" name="langue" id="langue" placeholder="Français…">
+      </div>
+      <div class="input_box">
+        <label for="nombre_exemplair">Nombre d'exemplaires</label>
+        <input type="number" name="nombre_exemplair" id="nombre_exemplair" placeholder="1">
+      </div>
+    </div>
+
+    <div class="input_box">
+      <label for="maison_edition">Maison d'édition</label>
+      <input type="text" name="maison_edition" id="maison_edition" placeholder="Gallimard, Seuil…">
+    </div>
+
+    <div class="form-divider"><span>✦</span></div>
+
+    <button type="submit"><span>＋ Ajouter le livre</span></button>
+
+  </form>
+
+</div>
 </body>
     <section class="footer1">
         <div class="f3">

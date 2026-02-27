@@ -66,41 +66,50 @@ $connexion = connecterBD();
         <div class="links">
             <a href="./../index.php"><b class="l1">Accueil</b></a>
             <a href="./../pages/wishlist.php"><b class="l2">Ma Liste de Lecture</b></a>
-        </div>
-        
+        </div>   
 </header>
 <body>
-    <div class="card mb-3" style="max-width: 540px;">
+ <div class="results-page">
+
+  <div class="results-heading">
+    <h2>Résultats de <em>recherche</em></h2>
+    <div class="results-rule"><span>✦</span></div>
+  </div>
+
+  <a href="javascript:history.back()" class="results-back">Nouvelle recherche</a>
+
+  <div class="card mb-3" style="max-width: 540px;">
     <div class="row g-0">
-    <div class="col-md-4">
-      <img src="./../images/symboles-educatifs-dessines-main-pour-amateurs-livres_87946-6752.png" class="img-fluid rounded-start" alt="...">
-    </div>
-    <div class="col-md-8">
-      <?php foreach($livres as $livre) : ?>
-      <div class="card-body">
-        
-        <h5 class="card-title">Titre :<?= $livre['titre'] ?></h5>
-        <p class="card-text"><b>Auteur : </b><?= $livre['auteur'] ?></p>
-        <p class="card-text"><b>Genre : </b><?= $livre['genre'] ?></p>
-        <p class="card-text"><b>Description : </b><?= $livre['description'] ?></p>
-        <p class="card-text"><b>Langue : </b><?= $livre['langue'] ?></p>
-        <p class="card-text"><b>Maison d'édition : </b><?= $livre['maison_edition'] ?></p>
-        <p class="card-text"><b>Nombres d'exemplaire : </b><?= $livre['nombre_exemplair'] ?></p>
-        
+      <div class="col-md-4">
+        <img src="./../images/symboles-educatifs-dessines-main-pour-amateurs-livres_87946-6752.png" class="img-fluid rounded-start" alt="...">
       </div>
-      <?php endforeach; ?>
-      
-<?php if (!empty($livres)) : ?>
-      <?php else : ?>
-    <div class="card-body">
-        <h5 class="card-title">Aucun résultat trouvé</h5>
-        <p class="card-text">Votre recherche n’a donné aucun livre. Essayez avec un autre mot-clé.</p>
-    </div>
-<?php endif; ?>
+      <div class="col-md-8">
+        <?php foreach($livres as $livre) : ?>
+        <div class="card-body">
+
+          <h5 class="card-title">Titre :<?= $livre['titre'] ?></h5>
+          <p class="card-text"><b>Auteur : </b><?= $livre['auteur'] ?></p>
+          <p class="card-text"><b>Genre : </b><?= $livre['genre'] ?></p>
+          <p class="card-text"><b>Description : </b><?= $livre['description'] ?></p>
+          <p class="card-text"><b>Langue : </b><?= $livre['langue'] ?></p>
+          <p class="card-text"><b>Maison d'édition : </b><?= $livre['maison_edition'] ?></p>
+          <p class="card-text"><b>Nombres d'exemplaire : </b><?= $livre['nombre_exemplair'] ?></p>
+
+        </div>
+        <?php endforeach; ?>
+
+        <?php if (!empty($livres)) : ?>
+        <?php else : ?>
+        <div class="card-body">
+          <h5 class="card-title">Aucun résultat trouvé</h5>
+          <p class="card-text">Votre recherche n'a donné aucun livre. Essayez avec un autre mot-clé.</p>
+        </div>
+        <?php endif; ?>
+      </div>
     </div>
   </div>
-</div>
 
+</div>
 
 </body>
 

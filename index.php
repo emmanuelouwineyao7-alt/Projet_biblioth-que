@@ -42,22 +42,8 @@ $telephones = mysqli_fetch_all($resultat_tel, 1);
     <title>LiveLivres</title>
     <!-- <link rel="stylesheet" href="./CSS/bootstrap.css"> -->
     <link rel="stylesheet" href="./CSS/style.css">
-    <style>
-     @import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
-
-     main {
-         max-width: 800px; 
-         margin: 40px auto; 
-         background: white; 
-         padding: 30px; 
-         border-radius: 8px; 
-         box-shadow: 0 2px 8px rgba(0,0,0,0.1); 
-        } 
-    main h1 { color: #4CAF50; margin-bottom: 20px; } 
-    p { line-height: 1.6; margin-bottom: 15px; }
-    .highlight { font-weight: bold; color: #4CAF50; } 
-    footer { text-align: center; padding: 20px; background: #eee; margin-top: 40px; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="header">
@@ -88,69 +74,60 @@ $telephones = mysqli_fetch_all($resultat_tel, 1);
     </header>
 
     <section class="body1">
-        <div class="container_first">
-            
+  <div class="glow"></div>
+  <div class="container_first">
+    <div>
+      <h2 class="cont">Bienvenue sur <br> <span>LiveLivres</span></h2>
+      <p class="cont1">
+        Accédez au savoir en un clic et transformez votre expérience de lecture
+        en un moment fluide, pratique et enrichissant.
+      </p>
+      <a href="./pages/catalogue.php" class="hero-cta"><span>Explorer la collection</span></a>
+    </div>
+    <div class="img">
+      <img src="./images/symboles-educatifs-dessines-main-pour-amateurs-livres_87946-6752.png" alt="" width="290px" height="290px">
+    </div>
+  </div>
+</section>
 
-            <div>
-                <h2 class="cont">Bienvenue sur <br> LiveLivres</h2>
-              <p class="cont1">
-                Accédez au savoir en un clic et transformez votre expérience de lecture <br> en un moment fluide, pratique et enrichissant.
-              </p>
-            </div>
-            <div class="img">
-                <img src="./images/symboles-educatifs-dessines-main-pour-amateurs-livres_87946-6752.png" alt="" width="290px" height="290px">
-            </div>
-        </div> 
-        
-    </section>
+<section class="body2">
+  <div class="cont2">
+    <img src="./images/search-alt-1-svgrepo-com.svg" alt="" width="40px" height="40px" class="ic1">
+    <h3><a href="./pages/search.php">Recherchez des livres</a></h3>
+    <p>Trouvez votre livre</p>
+  </div>
 
-    <section class="body2">
-        <div class="cont2">
-            <img src="./images/search-alt-1-svgrepo-com.svg" alt="" width="40px" height="40px" class="ic1">
-            <h3><a href="./pages/search.php">Recherchez des livres</a></h3>
-            <p>
-                Trouvez votre livre
-            </p>
-        </div>
+  <div class="cont2">
+    <img src="./images/list_alt_38dp_F19E39_FILL0_wght400_GRAD0_opsz40.svg" alt="" width="40px" height="40px" class="ic1">
+    <h3><a href="./pages/wishlist.php">Gérer vos lecture</a></h3>
+    <p>Ajouter, Modifier ou Supprimer un livre de votre liste</p>
+  </div>
+</section>
 
-        <div class="cont2">
-            <img src="./images/list_alt_38dp_F19E39_FILL0_wght400_GRAD0_opsz40.svg" alt="" width="40px" height="40px" class="ic1">
-            <h3><a href="./pages/wishlist.php">Gérer vos lecture</a></h3>
-            <p>
-                Ajouter, Modifier ou Supprimer un livre de votre liste
-            </p>
-        </div>
-    </section>
-    <section class="body3">
-        <div class="container_second">
-            <div class="cont3">
-               <h2>Découvrez notre sélection de livres</h2>
-            </div>
-            <div>
-                <button class="btn2"><a href="./pages/catalogue.php">Tout voir</a></button>
-            </div>
-        </div>
-        <p class="word">Livres populaire...</p>
-       
-    </section>
+<section class="body3">
+  <div class="container_second">
+    <div class="cont3">
+      <h2>Découvrez notre sélection de livres</h2>
+    </div>
+    <div>
+      <button class="btn2"><a href="./pages/catalogue.php">Tout voir</a></button>
+    </div>
+  </div>
+  <p class="word">Livres populaire...</p>
+</section>
 
-    <footer class="footer">
-        <main> 
-            <h1>À propos</h1> 
-        <p> Chez <span class="highlight">LiveLivres</span>, nous croyons que la lecture doit être vivante, interactive et accessible. Notre plateforme vous permet
-         d’explorer, gérer et enrichir votre bibliothèque numérique. 
-        </p> 
-        <p> Pour accéder au site et profiter de toutes nos fonctionnalités, il est indispensable de 
-            <span class="highlight">se connecter</span> ou de <span class="highlight">créer un compte</span>. 
-            Cela vous permet de sauvegarder vos lectures, personnaliser votre expérience et retrouver vos livres à tout moment. 
-        </p> 
-        <p> Que vous soyez passionné de romans, amateur d’essais ou curieux de 
-            nouvelles découvertes, notre mission est de rendre la lecture plus pratique et inspirante. 
-        </p> 
-            
-        <p> 📧 Contact : <a href="mailto:livelivres@gmail.com">livelivres@gmail.com</a> </p> 
-    </main>
-    </footer>
+<footer class="footer">
+  <main>
+    <h1>À propos</h1>
+    <p>Chez <span class="highlight">LiveLivres</span>, nous croyons que la lecture doit être vivante, interactive et accessible. Notre plateforme vous permet d'explorer, gérer et enrichir votre bibliothèque numérique.</p>
+    <p>Pour accéder au site et profiter de toutes nos fonctionnalités, il est indispensable de
+      <span class="highlight">se connecter</span> ou de <span class="highlight">créer un compte</span>.
+      Cela vous permet de sauvegarder vos lectures, personnaliser votre expérience et retrouver vos livres à tout moment.</p>
+    <p>Que vous soyez passionné de romans, amateur d'essais ou curieux de nouvelles découvertes, notre mission est de rendre la lecture plus pratique et inspirante.</p>
+    <p>📧 Contact : <a href="mailto:livelivres@gmail.com">livelivres@gmail.com</a></p>
+  </main>
+  <div class="footer-ornament">— ❧ —</div>
+</footer>
     <section class="footer1">
         <div class="f3">
             <div class="ssf3">

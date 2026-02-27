@@ -44,7 +44,12 @@ $email = $_SESSION['email'];
     </div>
 
 
-        <div class="container my-4">
+<div class="wishlist-heading">
+  <h2>Ma liste de <em>lecture</em></h2>
+  <div class="wishlist-rule"><span>✦</span></div>
+</div>
+
+<div class="container my-4">
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <?php foreach($liste_livres as $livres) : ?>
             <div class="col">

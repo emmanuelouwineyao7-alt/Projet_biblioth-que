@@ -51,7 +51,7 @@ $livres = mysqli_fetch_all($query_livres, MYSQLI_ASSOC);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>catalogue</title>
     <link rel="stylesheet" href="./../CSS/cat.css">
-    <link rel="stylesheet" href="./../CSS/bootstrap.css">
+
 </head>
 
 <header class="header">
@@ -72,39 +72,41 @@ $livres = mysqli_fetch_all($query_livres, MYSQLI_ASSOC);
         <h2>Notre Catalogue de livres</h2>
     </div>
 
-    
-    <div class="Add">
-        <h3>Découvrez notre collection</h3>
-        <div class="ajout">
-            <button class="ajout_btn"><a href="./add.php">Ajouter un livre</a></button>
-        </div>
-    </div>
+<div class="catalogue-wrapper">
 
-<table>
+  <div class="catalogue-header">
+    <h3>Découvrez notre <em>collection</em></h3>
+    <div class="header-rule"><span>✦</span></div>
+  </div>
 
-    <table class= "table">
-    <thead>
+  <div class="ajout">
+    <button class="ajout_btn"><a href="./add.php">＋ Ajouter un livre</a></button>
+  </div>
+
+  <div class="table-container">
+    <table class="table">
+      <thead>
         <tr>
-            <th scope="col">Titre</th>
+          <th scope="col">Titre</th>
+          <th scope="col">Actions</th>
         </tr>
-    </thead>
-    <tbody>
+      </thead>
+      <tbody>
         <?php foreach ($livres as $livre) : ?>
         <tr>
-        
-            <td><?= $livre['titre'] ?></td>
-
-            <td>
-                <button type="button" class="btn-btn-outline-primary"><a href="./detail.php?livre=<?= $livre['id'] ?>">Voir Détails</a></button>
-            
-                    <button type="button" class="btn btn-warning"> <a href="./../traitement-wish/wish.php?livre=<?= $livre['id'] ?>">Ajouter à ma liste</a></button>
-            
-            </td>
+          <td><span class="book-title"><?= htmlspecialchars($livre['titre']) ?></span></td>
+          <td>
+            <a href="./detail.php?livre=<?= $livre['id'] ?>" class="btn-detail">Voir détails</a>
+            <a href="./../traitement-wish/wish.php?livre=<?= $livre['id'] ?>" class="btn-wish">Ma liste</a>
+          </td>
         </tr>
         <?php endforeach ?>
-    </tbody>
-</table>
-</table>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
 
     
 </body>

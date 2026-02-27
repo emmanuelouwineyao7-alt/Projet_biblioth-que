@@ -75,7 +75,9 @@ $connexion = connecterBD();
         <img src="./../images/details-svgrepo-com.svg" alt="" width="40px" >
         <h2>Details</h2>
     </div>
-    <section class="detail">
+    
+
+<section class="detail">
 
     <div class="card mb-3 mx-auto" style="max-width: 540px;">
         <div class="row g-0">
@@ -84,7 +86,7 @@ $connexion = connecterBD();
             </div>
             <div class="col-md-8">
                 <div class="card-body">
-                    <h5 class="card-title">Titre :<?= $livre['titre'] ?></h5>
+                    <h5 class="detail-title">Titre :<?= $livre['titre'] ?></h5>
                     <p class="card-text"><b>Auteur : </b><?= $livre['auteur'] ?></p>
                     <p class="card-text"><b>Genre : </b><?= $livre['genre'] ?></p>
                     <p class="card-text"><b>Description : </b><?= $livre['description'] ?></p>
@@ -95,7 +97,7 @@ $connexion = connecterBD();
             </div>
         </div>
     </div>   
-    </section>   
+</section>
 </body>
     <section class="footer1">
         <div class="f3">

@@ -97,18 +97,20 @@ $connexion = connecterBD();
             </div>
         </div>
     </div>   
+
+    <button class="btn2"><a href="./../pages/catalogue.php">Retour</a></button>
+</section>
+
+<section class="footer1">
+    <div class="f3">
+        <div class="ssf3">
+            <img src="./../images/mail-svgrepo-com (1).jpg" alt="" width="30px" height="30px"> 
+            <a href="mailto:livelivres@gmail.com">livelivres@gmail.com</a>
+        </div>
+        <img src="./../images/linkedin-161-svgrepo-com.svg" alt="" width="20px" height="20px">
+        <img src="./../images/instagram-167-svgrepo-com.svg" alt="" width="20px" height="20px">
+        <img src="./../images/facebook-176-svgrepo-com.svg" alt="" width="20px" height="20px">
+    </div>
 </section>
 </body>
-    <section class="footer1">
-        <div class="f3">
-            <div class="ssf3">
-                <img src="./../images/mail-svgrepo-com (1).jpg" alt="" width="30px" height="30px"> 
-                <a href="mailto:livelivres@gmail.com">livelivres@gmail.com</a>
-            </div>
-            <img src="./../images/linkedin-161-svgrepo-com.svg" alt="" width="20px" height="20px">
-            <img src="./../images/instagram-167-svgrepo-com.svg" alt="" width="20px" height="20px">
-            <img src="./../images/facebook-176-svgrepo-com.svg" alt="" width="20px" height="20px">
-        </div>
-    </section>
-
 </html>

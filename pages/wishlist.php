@@ -79,7 +79,10 @@ $email = $_SESSION['email'];
             </div>
         <?php endforeach; ?>
     </div>
+    <button class="btn2"><a href="./../pages/catalogue.php">Retour</a></button>
 </div>
+
+
 
     
 </body>

@@ -97,7 +97,7 @@ $livres = mysqli_fetch_all($query_livres, MYSQLI_ASSOC);
           <td><span class="book-title"><?= htmlspecialchars($livre['titre']) ?></span></td>
           <td>
             <a href="./detail.php?livre=<?= $livre['id'] ?>" class="btn-detail">Voir détails</a>
-            <a href="./../traitement-wish/wish.php?livre=<?= $livre['id'] ?>" class="btn-wish">Ma liste</a>
+            <a href="./../traitement-wish/wish.php?livre=<?= $livre['id'] ?>" class="btn-wish">Ajouter a ma liste</a>
           </td>
         </tr>
         <?php endforeach ?>

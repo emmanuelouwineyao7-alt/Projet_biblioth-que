@@ -19,37 +19,6 @@
         </div>
 </header>
 <body>
-    <!-- <form action="./../traitement/traitement-add.php" accept-charset="utf-8" method="post">
-        <div class="input_box">
-          <label for="titre">Titre</label><br>
-          <input type="text" name="titre" placeholder="titre du livre">
-        </div>
-        <div class="input_box">
-            <label for="auter">Auteur</label><br>
-            <input type="text" name="auteur" placeholder="auteur">  
-        </div>
-        <div class="input_box">
-            <label for="genre">Genre</label><br>
-            <input type="text" name="genre" placeholder="genre">  
-        </div>
-        <div class="input_box">
-            <label for="description">Description</label><br>
-            <textarea name="description"  id="" placeholder="description" ></textarea>
-        </div>
-        <div class="input_box">
-            <label for="langue">Langue</label><br>
-            <input type="text" name="langue" placeholder="langue">  
-        </div>
-        <div class="input_box">
-            <label for="maison_edition">Maison d'edition</label><br>
-            <input type="text" name="maison_edition" placeholder="edition">
-        </div>
-        <div class="input_box">
-            <label for="nbre-exemplaire">Nombre exemplaire</label> <br>
-            <input type="nombre" name="nombre_exemplair" placeholder="exemplaire">
-        </div>
-        <button>Ajouter</button>
-    </form> -->
 
     <div class="add-page">
 

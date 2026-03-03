@@ -330,3 +330,46 @@ footer{
     from { opacity: 0; transform: translateY(16px); }
     to   { opacity: 1; transform: translateY(0); }
   }
+
+  .btn2 {
+    background: var(--brown-dark);
+    border: 2px solid var(--gold);
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 4px 4px 0 var(--gold);
+    transition: all 0.3s ease;
+  }
+
+  .btn2::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gold);
+    transform: translateX(-101%);
+    transition: transform 0.3s ease;
+    z-index: 0;
+  }
+
+  .btn2:hover::before { transform: translateX(0); }
+  .btn2:hover { box-shadow: 2px 2px 0 var(--gold); transform: translate(2px,2px); }
+
+  .btn2 a {
+    display: block;
+    padding: 11px 30px;
+    font-family: 'EB Garamond', serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cream);
+    text-decoration: none;
+    position: relative;
+    z-index: 1;
+    transition: color 0.3s ease;
+  }
+
+  .btn2:hover a { color: var(--brown-dark); }
+
+

@@ -104,18 +104,6 @@ $telephones = mysqli_fetch_all($resultat_tel, 1);
   </div>
 </section>
 
-<section class="body3">
-  <div class="container_second">
-    <div class="cont3">
-      <h2>Découvrez notre sélection de livres</h2>
-    </div>
-    <div>
-      <button class="btn2"><a href="./pages/catalogue.php">Tout voir</a></button>
-    </div>
-  </div>
-  <p class="word">Livres populaire...</p>
-</section>
-
 <footer class="footer">
   <main>
     <h1>À propos</h1>
